@@ -1,0 +1,21 @@
+# Gradle files
+.gradle/
+build/
+
+# Android Studio files
+.idea/
+*.iml
+.cxx/
+
+# Local configuration
+local.properties
+
+# APK files
+*.apk
+
+# Build artifacts and dependencies that we downloaded or cloned
+/libretro-super/
+/mgba/
+/mgba_core/
+/mgba_libretro_android.so.zip
+/RetroArch_aarch64.apk
